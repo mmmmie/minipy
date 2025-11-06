@@ -1,0 +1,15 @@
+512
+-4
+13
+Exponentiation (right-associative):
+2 ** 3 ** 2 = 512
+(2 ** 3) ** 2 = 64
+Unary minus vs exponentiation:
+-2 ** 2 = -4
+(-2) ** 2 = 4
+Addition/Subtraction (left-associative):
+10 - 3 - 2 = 5
+10 / 2 / 2 = 2.5
+Mixed precedence:
+2 + 3 * 4 = 14
+(2 + 3) * 4 = 20

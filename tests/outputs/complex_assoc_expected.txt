@@ -1,0 +1,31 @@
+a = 14
+b = 20
+c = 512
+d = 0.0
+e = 2
+f = True
+g = True
+h = True
+i = True
+j = True
+k = False
+l = True
+m = False
+n = False
+o = 0
+p = 5
+q = 6
+r = -6
+s = 8
+t = 4
+u = 3
+v = 3
+w = 32
+x = 0
+y = True
+z = 36
+<class 'bool'>
+True
+aa = True
+ab = True
+ac = 16

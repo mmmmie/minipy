@@ -1,0 +1,8 @@
+First
+Second
+Third
+3
+This should be printed
+2
+1
+0

@@ -1,0 +1,7 @@
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'list'>
+<class 'tuple'>
+<class 'bool'>
+<class 'NoneType'>

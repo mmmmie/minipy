@@ -1,0 +1,42 @@
+---- Arithmetic Operators (ints) ----
+a = 10 b = 4
+a + b = 14
+a - b = 6
+a * b = 40
+a / b = 2.5
+a % b = 2
+a ** b = 10000
+---- Bitwise Operators (ints) ----
+a = 10 b = 4
+a & b = 0
+a | b = 14
+a ^ b = 14
+a << 1 = 20
+a >> 1 = 5
+---- Comparison Operators ----
+a = 10 b = 4
+a == b: False
+a != b: True
+a < b: False
+a > b: True
+a <= b: False
+a >= b: True
+---- Mixed int and float arithmetic ----
+x = 4.375 y = 3.5
+x + y = 7.875
+x - y = 0.875
+x * y = 15.3125
+x / y = 1.25
+---- String Operators ----
+s1 = hello s2 = world
+---- String Comparisons ----
+s1 == s2: False
+s1 != s2: True
+s1 < s2: True
+s1 > s2: False
+---- Logical Operators (short-circuit) ----
+a and b = 4
+a or b = 10
+not a = False
+s1 and s2 = world
+s1 or s2 = hello
